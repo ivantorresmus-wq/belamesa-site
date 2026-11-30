@@ -221,7 +221,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .mf-txt{justify-items:center}
 .manifesto .mf-txt .eyebrow{justify-self:center}
 .manifesto blockquote{max-width:none!important;font-size:clamp(1.5rem,2.6vw,2.3rem)!important}
-.manifesto .sig{justify-content:center}
+.manifesto .sig{justify-content:center;margin-top:0}
+.mf-txt{gap:14px!important}
+.manifesto .sig img{width:170px!important}
+.mf-slogan{color:var(--gold-soft);font-size:1.05rem;letter-spacing:.06em;margin:0;line-height:1}
+.manifesto .wrap{--g:28px;gap:var(--g)!important}
+.mf-txt{display:flex!important;flex-direction:column;align-items:center;gap:var(--g)!important}
+.mf-txt>*{margin:0!important}
+.manifesto blockquote{line-height:1.05!important}
+.manifesto .sig img{display:block;height:auto}
+.manifesto blockquote{text-align:center}
 .manifesto .mv{width:min(100%,46vw,760px)}
 .mf-txt{display:grid;gap:18px}
 .mv{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);border:1px solid rgba(217,178,90,.35)}
@@ -451,7 +460,7 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
     <div class="mf-txt">
       <p class="eyebrow">Nosso compromisso</p>
       <blockquote>“Tudo o que a gente faz cabe nesse sorriso.”</blockquote>
-      <div class="sig"><img src="img/logo.png" alt="Belamesa"><span>Cuidado que chega ao prato.</span></div>
+      <div class="sig"><img src="img/logo.png" alt="Belamesa"></div>
     </div>
     <div class="mv" data-vimeo="1251329556" data-h="da47d798cb">
       <button class="mv-poster" type="button" aria-label="Assistir ao manifesto da Belamesa (1 minuto e 41 segundos)">
@@ -468,6 +477,7 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
         </div>
       </div>
     </div>
+    <p class="mf-slogan">Cuidado que chega ao prato.</p>
   </div>
 </section>
 
