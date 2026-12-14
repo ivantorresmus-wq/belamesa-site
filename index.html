@@ -346,6 +346,20 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
 .vcard .vt{display:block;font-size:1.15rem;font-weight:600;margin-top:6px;color:var(--graphite);line-height:1.25}
 .vcard .vd{display:block;font-size:.9rem;color:var(--graphite-3);margin-top:6px;max-width:48ch;line-height:1.5}
 @media (max-width:760px){.v-grid{grid-template-columns:1fr}.bill .meta span+span::before{display:none}.bill{min-height:520px}.bill::after{background:linear-gradient(0deg,rgba(43,41,42,.96) 0%,rgba(43,41,42,.75) 55%,rgba(43,41,42,.2) 100%)}}
+/* destaque: cartão dividido (texto + colagem) */
+.bill.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:stretch;min-height:0}
+.bill.split::after{display:none}
+.bill.split .in{max-width:none;align-self:center;position:relative;overflow:hidden}
+.bill.split .in::before{content:"";position:absolute;right:-40px;bottom:-30px;width:300px;height:180px;background:url(img/galho-linha.svg) no-repeat center/contain;opacity:.07;pointer-events:none}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;padding:8px;min-height:540px}
+.collage figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:var(--graphite-2)}
+.collage .c1{grid-row:1/3}
+.collage img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+.collage .c1 img{object-position:50% 28%}
+.collage .c3 img{object-position:18% 55%}
+.bill.split:hover .collage img{transform:scale(1.03)}
+.collage figcaption{position:absolute;left:10px;bottom:10px;font-size:.72rem;font-weight:500;letter-spacing:.02em;color:var(--white);background:rgba(43,41,42,.78);padding:.35em .75em;border-radius:999px;backdrop-filter:blur(4px)}
+@media (max-width:860px){.bill.split{grid-template-columns:1fr}.collage{order:-1;min-height:0;height:min(92vw,420px)}.bill.split .in{padding-top:28px}}
 /* lightbox + player */
 .lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,10,.96);display:grid;grid-template-rows:auto 1fr auto;color:var(--white)}
 .lb[hidden]{display:none}
@@ -558,8 +572,7 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
       </div>
       <p>Apoiamos iniciativas que valorizam quem faz a gestão pública do jeito certo, com responsabilidade, transparência e cuidado com quem está na ponta.</p>
     </div>
-    <div class="bill">
-      <img src="evento/fotos/050.jpg" alt="Estande da Belamesa no saguão da Alesp, com o telão do Prêmio Efetividade Pública 2026 ao fundo">
+    <div class="bill split">
       <div class="in">
         <p class="tag"><i></i>Em destaque</p>
         <h3>Prêmio Efetividade Pública 2026</h3>
@@ -569,6 +582,11 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
           <button type="button" class="btn btn-gold" data-video="0"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Assistir ao filme</button>
           <button type="button" class="btn btn-ghost" data-tab-go="fotos">Ver fotos</button>
         </div>
+      </div>
+      <div class="collage">
+        <figure class="c1"><img src="evento/fotos/062.jpg" alt="Convidada sorrindo com a sacola Belamesa no saguão da Alesp"><figcaption>O kit Belamesa</figcaption></figure>
+        <figure class="c2"><img src="evento/fotos/116.jpg" alt="Auditório Franco Montoro lotado durante a entrega do prêmio"><figcaption>Auditório Franco Montoro</figcaption></figure>
+        <figure class="c3"><img src="evento/fotos/043.jpg" alt="Estande da Belamesa recebendo os convidados"><figcaption>Estande Belamesa</figcaption></figure>
       </div>
     </div>
     <div class="tabs" role="tablist" aria-label="Galeria do evento">
