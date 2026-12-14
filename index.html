@@ -288,6 +288,83 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 footer img{height:26px;width:auto;display:block;opacity:.9}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* events: Netflix-style, na paleta do site (areia + grafite + dourado) */
+.events{background:var(--sand);color:var(--graphite-2);overflow:hidden}
+.events .ev-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.events h2.ev-title{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:600;margin-top:12px;max-width:22ch}
+.events .ev-head p{color:var(--graphite-3);max-width:46ch;margin-top:12px}
+.bill{position:relative;margin-top:40px;border-radius:18px;overflow:hidden;min-height:min(62vh,560px);display:flex;align-items:flex-end;background:var(--graphite);color:var(--white);box-shadow:0 24px 50px -24px rgba(43,41,42,.55)}
+.bill>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.bill::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,41,42,.94) 0%,rgba(43,41,42,.72) 40%,rgba(43,41,42,.08) 78%),linear-gradient(0deg,rgba(43,41,42,.85) 0%,rgba(43,41,42,0) 45%)}
+.bill .in{position:relative;z-index:2;padding:clamp(28px,4.5vw,56px);max-width:640px}
+.bill .tag{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft)}
+.bill .tag i{width:22px;height:2px;background:var(--gold-soft);display:block}
+.bill h3{font-size:clamp(1.8rem,3.8vw,3rem);font-weight:600;margin-top:12px;line-height:1.1;letter-spacing:-.01em}
+.bill .meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:.9rem;color:rgba(255,255,255,.78)}
+.bill .meta b{color:var(--gold-soft);font-weight:600}
+.bill .meta span+span::before{content:"·";margin-right:16px;color:rgba(255,255,255,.4)}
+.bill p.lead{margin-top:14px;color:rgba(255,255,255,.84);font-weight:300;max-width:50ch}
+.bill .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.bill .btn-gold svg{width:15px;height:15px}
+.events .btn-ghost{background:transparent}
+.tabs{display:flex;gap:6px;margin-top:44px;border-bottom:1px solid rgba(43,41,42,.14)}
+.tabs button{font-family:var(--body);font-size:1rem;font-weight:500;color:var(--stone);background:none;border:0;padding:14px 18px;cursor:pointer;position:relative;display:inline-flex;gap:8px;align-items:baseline}
+.tabs button small{font-size:.75rem;color:var(--stone);opacity:.8;font-variant-numeric:tabular-nums}
+.tabs button[aria-selected="true"]{color:var(--graphite)}
+.tabs button[aria-selected="true"] small{color:var(--gold)}
+.tabs button[aria-selected="true"]::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:3px;border-radius:2px;background:var(--gold)}
+.tabs button:hover{color:var(--graphite)}
+.panel{padding-top:4px}
+.row{margin-top:36px}
+.row-head{display:flex;justify-content:space-between;align-items:end;gap:16px}
+.row-head h3{font-size:1.2rem;font-weight:600;color:var(--graphite)}
+.row-head p{font-size:.88rem;color:var(--stone);margin-top:4px}
+.events .arrows button{width:40px;height:40px;font-size:1rem;border:1px solid rgba(43,41,42,.25);color:var(--graphite);background:transparent}
+.events .arrows button:hover{background:var(--graphite);color:var(--white);border-color:var(--graphite)}
+.e-rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;padding-block:10px 18px;padding-left:max(var(--gut-l),calc((100vw - var(--maxw))/2 + 16px));padding-right:var(--gut-r);scrollbar-width:none;scroll-padding-left:max(var(--gut-l),calc((100vw - var(--maxw))/2 + 16px))}
+.e-rail::-webkit-scrollbar{display:none}
+.tile{flex:0 0 auto;height:clamp(220px,28vw,320px);aspect-ratio:2/3;scroll-snap-align:start;border:0;padding:0;border-radius:12px;overflow:hidden;background:var(--graphite-2);cursor:zoom-in;position:relative;box-shadow:0 10px 24px -14px rgba(43,41,42,.5);transition:transform .3s ease,box-shadow .3s ease}
+.tile.wide{aspect-ratio:3/2}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.tile::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 0 var(--gold);transition:box-shadow .3s ease}
+.tile:hover,.tile:focus-visible{transform:translateY(-6px);box-shadow:0 20px 34px -16px rgba(43,41,42,.6);z-index:2}
+.tile:hover::after,.tile:focus-visible::after{box-shadow:inset 0 0 0 3px var(--gold-soft)}
+.tile:hover img{transform:scale(1.05)}
+.v-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:36px}
+.vcard{border:0;padding:0;background:var(--cream);color:inherit;text-align:left;cursor:pointer;font-family:var(--body);border-radius:16px;overflow:hidden;box-shadow:0 12px 28px -18px rgba(43,41,42,.5);transition:transform .3s ease}
+.vcard:hover{transform:translateY(-4px)}
+.vcard .poster{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--graphite-2)}
+.vcard .poster img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.vcard .poster::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(43,41,42,.55) 0%,rgba(43,41,42,0) 55%)}
+.vcard .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:72px;height:72px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(217,178,90,.25);transition:transform .3s,background .3s}
+.vcard .play svg{width:24px;height:24px;margin-left:4px;color:var(--white)}
+.vcard .dur{position:absolute;right:12px;bottom:12px;z-index:2;font-size:.78rem;font-weight:600;color:var(--white);background:rgba(43,41,42,.75);padding:.25em .6em;border-radius:4px;font-variant-numeric:tabular-nums}
+.vcard:hover .poster img{transform:scale(1.05)}
+.vcard:hover .play{transform:translate(-50%,-50%) scale(1.08);background:#946b02}
+.vcard .vtxt{display:block;padding:18px 22px 24px}
+.vcard .kicker{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;display:block}
+.vcard .vt{display:block;font-size:1.15rem;font-weight:600;margin-top:6px;color:var(--graphite);line-height:1.25}
+.vcard .vd{display:block;font-size:.9rem;color:var(--graphite-3);margin-top:6px;max-width:48ch;line-height:1.5}
+@media (max-width:760px){.v-grid{grid-template-columns:1fr}.bill .meta span+span::before{display:none}.bill{min-height:520px}.bill::after{background:linear-gradient(0deg,rgba(43,41,42,.96) 0%,rgba(43,41,42,.75) 55%,rgba(43,41,42,.2) 100%)}}
+/* lightbox + player */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,10,.96);display:grid;grid-template-rows:auto 1fr auto;color:var(--white)}
+.lb[hidden]{display:none}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 14px) var(--gut-r) 10px var(--gut-l);font-size:.85rem;color:rgba(255,255,255,.7)}
+.lb-x{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:transparent;color:var(--white);font-size:1.3rem;cursor:pointer}
+.lb-x:hover{background:rgba(255,255,255,.12)}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;overflow:hidden;padding:0 var(--gut-r) 0 var(--gut-l)}
+.lb-stage img,.lb-stage video{max-width:100%;max-height:calc(100vh - 170px);max-height:calc(100dvh - 170px);object-fit:contain;border-radius:6px;display:block}
+.lb-stage video{width:min(100%,1280px);background:#000}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:var(--white);font-size:1.3rem;cursor:pointer}
+.lb-nav:hover{background:rgba(255,255,255,.25)}
+.lb-prev{left:max(12px,var(--gut-l))}.lb-next{right:max(12px,var(--gut-r))}
+.lb-strip{display:flex;gap:6px;overflow-x:auto;padding:12px var(--gut-r) calc(env(safe-area-inset-bottom,0px) + 14px) var(--gut-l);scrollbar-width:none;justify-content:safe center}
+.lb-strip::-webkit-scrollbar{display:none}
+.lb-strip button{flex:0 0 auto;width:54px;height:54px;border-radius:6px;overflow:hidden;border:2px solid transparent;padding:0;opacity:.5;cursor:pointer;background:none}
+.lb-strip button.on{border-color:var(--gold-soft);opacity:1}
+.lb-strip img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:600px){.lb-nav{display:none}}
+
 </style>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "LocalBusiness"], "@id": "https://www.belamesaalimentos.com.br/#empresa", "name": "Belamesa", "alternateName": "Belamesa Alimentos", "url": "https://www.belamesaalimentos.com.br/", "logo": "https://www.belamesaalimentos.com.br/img/logo.png", "image": "https://www.belamesaalimentos.com.br/img/equipe.webp", "slogan": "Cuidado que chega ao prato.", "description": "Fornecimento de gêneros alimentícios para o setor público, com responsabilidade técnica em nutrição.", "foundingDate": "2013", "founder": {"@type": "Person", "name": "Paulo Jesus Pereira"}, "telephone": "+55-11-2638-7132", "email": "contato@belamesa.net.br", "address": {"@type": "PostalAddress", "streetAddress": "Avenida Varsóvia, 700", "addressLocality": "Santo André", "addressRegion": "SP", "addressCountry": "BR"}, "areaServed": [{"@type": "State", "name": "São Paulo"}, {"@type": "State", "name": "Paraná"}], "knowsAbout": ["Merenda escolar", "Gêneros alimentícios", "Licitações públicas", "Alimentação escolar", "Nutrição"]}, {"@type": "WebSite", "@id": "https://www.belamesaalimentos.com.br/#site", "url": "https://www.belamesaalimentos.com.br/", "name": "Belamesa", "inLanguage": "pt-BR", "publisher": {"@id": "https://www.belamesaalimentos.com.br/#empresa"}}, {"@type": "VideoObject", "name": "Manifesto Belamesa", "description": "Tudo o que a gente faz cabe nesse sorriso. Manifesto da Belamesa sobre alimentação escolar e cuidado que chega ao prato.", "thumbnailUrl": "https://www.belamesaalimentos.com.br/img/manifesto-capa.webp", "uploadDate": "2026-11-17", "duration": "PT1M41S", "embedUrl": "https://player.vimeo.com/video/1251329556?h=da47d798cb", "publisher": {"@id": "https://www.belamesaalimentos.com.br/#empresa"}}]}</script>
@@ -301,6 +378,7 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
       <a href="#jornada">Da licitação ao prato</a>
       <a href="#garantias">Garantias</a>
       <a href="#atendemos">Onde atendemos</a>
+      <a href="#eventos">Eventos</a>
       <a class="btn btn-gold" href="#contato">Fale conosco</a>
     </nav>
   </div>
@@ -471,6 +549,101 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
   </div>
 </section>
 
+<section class="section events" id="eventos" aria-labelledby="ev-h">
+  <div class="wrap">
+    <div class="ev-head">
+      <div>
+        <p class="eyebrow">Belamesa em eventos</p>
+        <h2 class="ev-title" id="ev-h">Presente onde a boa gestão pública é reconhecida.</h2>
+      </div>
+      <p>Apoiamos iniciativas que valorizam quem faz a gestão pública do jeito certo, com responsabilidade, transparência e cuidado com quem está na ponta.</p>
+    </div>
+    <div class="bill">
+      <img src="evento/fotos/050.jpg" alt="Estande da Belamesa no saguão da Alesp, com o telão do Prêmio Efetividade Pública 2026 ao fundo">
+      <div class="in">
+        <p class="tag"><i></i>Em destaque</p>
+        <h3>Prêmio Efetividade Pública 2026</h3>
+        <div class="meta"><span><b>UVESP</b></span><span>Alesp · São Paulo</span><span>9 de dezembro de 2026</span></div>
+        <p class="lead">A Belamesa apoiou a cerimônia da UVESP que reconheceu municípios, gestores e servidores formados no programa Modernização e Efetividade na Gestão Pública.</p>
+        <div class="cta">
+          <button type="button" class="btn btn-gold" data-video="0"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Assistir ao filme</button>
+          <button type="button" class="btn btn-ghost" data-tab-go="fotos">Ver fotos</button>
+        </div>
+      </div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Galeria do evento">
+      <button type="button" role="tab" id="tab-fotos" aria-controls="p-fotos" aria-selected="true">Fotos <small>26</small></button>
+      <button type="button" role="tab" id="tab-videos" aria-controls="p-videos" aria-selected="false" tabindex="-1">Vídeos <small>2</small></button>
+    </div>
+  </div>
+
+  <div class="panel" id="p-fotos" role="tabpanel" aria-labelledby="tab-fotos">
+    <div class="row">
+      <div class="wrap row-head"><div><h3>A ativação Belamesa</h3><p>Estande, kits e o cuidado em cada detalhe.</p></div><div class="arrows"><button type="button" data-dir="-1" aria-label="Voltar">&#8592;</button><button type="button" data-dir="1" aria-label="Avançar">&#8594;</button></div></div>
+      <div class="e-rail" data-set="ativacao">
+        <button class="tile wide" data-n="050"><img src="evento/thumbs/050.jpg" alt="Estande Belamesa e telão do prêmio" loading="lazy"></button>
+        <button class="tile" data-n="008"><img src="evento/thumbs/008.jpg" alt="Placa Belamesa, Cuidado que chega ao prato" loading="lazy"></button>
+        <button class="tile" data-n="016"><img src="evento/thumbs/016.jpg" alt="Balcão Belamesa com os kits" loading="lazy"></button>
+        <button class="tile" data-n="006"><img src="evento/thumbs/006.jpg" alt="Kits Belamesa com cartão da marca" loading="lazy"></button>
+        <button class="tile wide" data-n="043"><img src="evento/thumbs/043.jpg" alt="Equipe Belamesa recebendo os convidados" loading="lazy"></button>
+        <button class="tile" data-n="010"><img src="evento/thumbs/010.jpg" alt="Detalhe do kit Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="052"><img src="evento/thumbs/052.jpg" alt="Sacola Belamesa sendo entregue" loading="lazy"></button>
+        <button class="tile" data-n="004"><img src="evento/thumbs/004.jpg" alt="Sacola Belamesa em detalhe" loading="lazy"></button>
+      </div>
+    </div>
+    <div class="row">
+      <div class="wrap row-head"><div><h3>Quem levou a Belamesa para casa</h3><p>Gestores e servidores homenageados com o kit Belamesa.</p></div><div class="arrows"><button type="button" data-dir="-1" aria-label="Voltar">&#8592;</button><button type="button" data-dir="1" aria-label="Avançar">&#8594;</button></div></div>
+      <div class="e-rail" data-set="pessoas">
+        <button class="tile" data-n="026"><img src="evento/thumbs/026.jpg" alt="Convidado com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="062"><img src="evento/thumbs/062.jpg" alt="Convidada com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="030"><img src="evento/thumbs/030.jpg" alt="Convidado com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="040"><img src="evento/thumbs/040.jpg" alt="Convidada com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="097"><img src="evento/thumbs/097.jpg" alt="Convidado com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="034"><img src="evento/thumbs/034.jpg" alt="Convidada com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="041"><img src="evento/thumbs/041.jpg" alt="Convidado com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="032"><img src="evento/thumbs/032.jpg" alt="Convidado com a sacola Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="104"><img src="evento/thumbs/104.jpg" alt="Convidado recebendo o kit Belamesa" loading="lazy"></button>
+        <button class="tile" data-n="051"><img src="evento/thumbs/051.jpg" alt="Convidado com a sacola Belamesa no auditório" loading="lazy"></button>
+      </div>
+    </div>
+    <div class="row">
+      <div class="wrap row-head"><div><h3>A cerimônia na Alesp</h3><p>O auditório Franco Montoro na entrega do prêmio.</p></div><div class="arrows"><button type="button" data-dir="-1" aria-label="Voltar">&#8592;</button><button type="button" data-dir="1" aria-label="Avançar">&#8594;</button></div></div>
+      <div class="e-rail" data-set="cerimonia">
+        <button class="tile wide" data-n="116"><img src="evento/thumbs/116.jpg" alt="Auditório lotado na cerimônia" loading="lazy"></button>
+        <button class="tile wide" data-n="061"><img src="evento/thumbs/061.jpg" alt="Telão do Prêmio Efetividade Pública 2026" loading="lazy"></button>
+        <button class="tile" data-n="059"><img src="evento/thumbs/059.jpg" alt="Equipe no palco com a marca Belamesa no telão" loading="lazy"></button>
+        <button class="tile wide" data-n="126"><img src="evento/thumbs/126.jpg" alt="Discurso na tribuna" loading="lazy"></button>
+        <button class="tile wide" data-n="144"><img src="evento/thumbs/144.jpg" alt="Mesa de autoridades" loading="lazy"></button>
+        <button class="tile wide" data-n="158"><img src="evento/thumbs/158.jpg" alt="Município homenageado no palco" loading="lazy"></button>
+        <button class="tile wide" data-n="159"><img src="evento/thumbs/159.jpg" alt="Homenageados com os certificados" loading="lazy"></button>
+        <button class="tile wide" data-n="091"><img src="evento/thumbs/091.jpg" alt="Convidadas no auditório" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel wrap" id="p-videos" role="tabpanel" aria-labelledby="tab-videos" hidden>
+    <div class="v-grid">
+      <button type="button" class="vcard" data-video="0">
+        <span class="poster"><img src="evento/videos/poster-evento.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span><span class="dur">1:59</span></span>
+        <span class="vtxt"><span class="kicker">Filme oficial</span><span class="vt">Belamesa no Prêmio Efetividade Pública</span><span class="vd">Os discursos, os homenageados e a parceria entre a UVESP e a Belamesa na cerimônia da Alesp.</span></span>
+      </button>
+      <button type="button" class="vcard" data-video="1">
+        <span class="poster"><img src="evento/videos/poster-ativacao.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span><span class="dur">0:52</span></span>
+        <span class="vtxt"><span class="kicker">Ativação</span><span class="vt">Cuidado que chega ao prato, e ao evento</span><span class="vd">O kit Belamesa entregue a cada gestor e servidor homenageado.</span></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galeria" hidden>
+  <div class="lb-top"><span id="lb-count"></span><button type="button" class="lb-x" id="lb-x" aria-label="Fechar">&#10005;</button></div>
+  <div class="lb-stage" id="lb-stage">
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Anterior">&#8592;</button>
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Próxima">&#8594;</button>
+  </div>
+  <div class="lb-strip" id="lb-strip"></div>
+</div>
+
 <section class="manifesto" id="manifesto" aria-label="Manifesto">
   <img src="img/manifesto-fundo.webp" alt="" loading="lazy">
   <div class="wrap">
@@ -588,6 +761,72 @@ footer img{height:26px;width:auto;display:block;opacity:.9}
   document.querySelectorAll('[data-watch]').forEach(function(a){
     a.addEventListener('click',function(e){ e.preventDefault(); document.getElementById('manifesto').scrollIntoView({behavior:'smooth',block:'center'}); setTimeout(function(){ if(!player && box.querySelector('.mv-poster')) play(); },700); });
   });
+})();
+(function(){
+  /* eventos: abas */
+  var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]'));
+  function showTab(id,focus){
+    tabs.forEach(function(t){var on=t.id==='tab-'+id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on;if(on&&focus)t.focus()});
+  }
+  tabs.forEach(function(t,k){
+    t.addEventListener('click',function(){showTab(t.id.slice(4))});
+    t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(k+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];showTab(n.id.slice(4),true)}});
+  });
+  document.querySelectorAll('[data-tab-go]').forEach(function(b){b.addEventListener('click',function(){showTab(b.dataset.tabGo);document.querySelector('.tabs').scrollIntoView({behavior:'smooth',block:'start'})})});
+
+  /* eventos: trilhos */
+  document.querySelectorAll('.row').forEach(function(row){
+    var r=row.querySelector('.e-rail');
+    row.querySelectorAll('[data-dir]').forEach(function(b){b.addEventListener('click',function(){r.scrollBy({left:(+b.dataset.dir)*r.clientWidth*.8,behavior:'smooth'})})});
+  });
+
+  /* eventos: lightbox de fotos e player de vídeo */
+  var lb=document.getElementById('lb'),stage=document.getElementById('lb-stage'),strip=document.getElementById('lb-strip'),count=document.getElementById('lb-count');
+  var prevB=document.getElementById('lb-prev'),nextB=document.getElementById('lb-next');
+  var list=[],idx=0,media=null,lastFocus=null;
+  var VIDEOS=[
+    {h:'evento/videos/evento-h.mp4',v:'evento/videos/evento-v.mp4',poster:'evento/videos/poster-evento.jpg',title:'Belamesa no Prêmio Efetividade Pública'},
+    {h:'evento/videos/ativacao-h.mp4',v:'evento/videos/ativacao-v.mp4',poster:'evento/videos/poster-ativacao.jpg',title:'Ativação Belamesa'}
+  ];
+  function setMedia(el){if(media)media.remove();media=el;stage.insertBefore(el,prevB)}
+  function openLb(){lastFocus=document.activeElement;lb.hidden=false;document.body.style.overflow='hidden';document.getElementById('lb-x').focus()}
+  function closeLb(){if(media&&media.tagName==='VIDEO')media.pause();if(media){media.remove();media=null}lb.hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+  function showPhoto(k){
+    idx=(k+list.length)%list.length;var n=list[idx];
+    var im=new Image();im.src='evento/fotos/'+n.dataset.n+'.jpg';im.alt=n.querySelector('img').alt;setMedia(im);
+    count.textContent=(idx+1)+' / '+list.length;
+    [].forEach.call(strip.children,function(c,j){c.classList.toggle('on',j===idx);if(j===idx)c.scrollIntoView({block:'nearest',inline:'center'})});
+  }
+  document.querySelectorAll('.tile').forEach(function(t){
+    t.addEventListener('click',function(){
+      list=[].slice.call(t.parentNode.querySelectorAll('.tile'));
+      strip.innerHTML='';strip.hidden=false;prevB.hidden=nextB.hidden=false;
+      list.forEach(function(x,j){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Foto '+(j+1));b.innerHTML='<img src="'+x.querySelector('img').src+'" alt="">';b.addEventListener('click',function(){showPhoto(j)});strip.appendChild(b)});
+      openLb();showPhoto(list.indexOf(t));
+    });
+  });
+  document.querySelectorAll('[data-video]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=VIDEOS[+b.dataset.video],tall=window.matchMedia('(max-aspect-ratio: 4/5)').matches;
+      var el=document.createElement('video');el.controls=true;el.playsInline=true;el.autoplay=true;el.poster=v.poster;el.src=tall?v.v:v.h;el.setAttribute('aria-label',v.title);
+      strip.hidden=true;prevB.hidden=nextB.hidden=true;count.textContent=v.title;
+      openLb();setMedia(el);
+    });
+  });
+  prevB.addEventListener('click',function(){showPhoto(idx-1)});
+  nextB.addEventListener('click',function(){showPhoto(idx+1)});
+  document.getElementById('lb-x').addEventListener('click',closeLb);
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target===stage)closeLb()});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')closeLb();
+    else if(!strip.hidden&&e.key==='ArrowRight')showPhoto(idx+1);
+    else if(!strip.hidden&&e.key==='ArrowLeft')showPhoto(idx-1);
+  });
+  var sx=null;
+  stage.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  stage.addEventListener('touchend',function(e){if(sx===null||strip.hidden)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)showPhoto(idx+(dx<0?1:-1));sx=null});
+
 })();
 </script>
 
